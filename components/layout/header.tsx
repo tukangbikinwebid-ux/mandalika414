@@ -105,7 +105,7 @@ export default function Header({
           <div className="absolute -inset-1 bg-gradient-to-r from-yellow-300 to-orange-400 rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-300"></div>
           <div className="relative">
             <h1 className="text-2xl md:text-3xl font-black bg-gradient-to-r from-white via-yellow-100 to-white bg-clip-text text-transparent drop-shadow-2xl tracking-tight">
-              PSAK-413
+              PSAK-414
             </h1>
           </div>
         </div>

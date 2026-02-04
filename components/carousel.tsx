@@ -12,7 +12,7 @@ const SLIDES = [
     title: "DISKON ROBLOX SETIAP HARI",
     subtitle: "Gunakan kode: PROMOROBLOX",
     text: "Diskon 5K tiap jam 12.00 WIB, reset setiap hari",
-    badge: "Top Up di PSAK-413",
+    badge: "Top Up di PSAK-414",
     image:
       "https://sbclbzad8s.ufs.sh/f/vI07edVR8nimhjesnNrfOHsdF5ArRwGp1kiJ8NbcmBPn90h6",
   },
@@ -102,7 +102,7 @@ export function HeroCarousel() {
                 {/* top */}
                 <div className="flex items-center gap-2 text-white/70">
                   <span className="inline-flex h-7 items-center rounded-full bg-white/10 px-3 text-xs font-medium backdrop-blur">
-                    PSAK-413
+                    PSAK-414
                   </span>
                   <span className="text-xs text-white/50">
                     Promo gaming dan voucher

@@ -540,7 +540,7 @@ export default function ProcessPage() {
           </div>
           <div>
             <h1 className="text-2xl font-extrabold tracking-tight text-gray-900 flex items-center gap-2">
-              Penurunan Nilai PSAK 413
+              Penurunan Nilai PSAK 414
               {running && (
                 <span className="inline-flex items-center gap-1 px-2 py-1 bg-amber-100 text-amber-700 text-xs rounded-full font-bold animate-pulse">
                   <Zap className="w-3 h-3" /> Processing
@@ -741,7 +741,7 @@ export default function ProcessPage() {
 
                   <div className="pt-4 border-t-2 border-gray-100 mt-4">
                     <p className="text-xs text-gray-400 mb-2 uppercase tracking-wider font-bold">
-                      Total Amount (PSAK 413)
+                      Total Amount (PSAK 414)
                     </p>
                     <p className="text-xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 truncate">
                       {formatCurrency(currentImport.total_psak413_amount || 0)}
@@ -833,7 +833,7 @@ export default function ProcessPage() {
                 <h2 className="font-bold text-gray-800 text-sm sm:text-base">
                   {dataMode === "preview"
                     ? "📋 Preview Data Upload"
-                    : "📊 Hasil Perhitungan PSAK 413"}
+                    : "📊 Hasil Perhitungan PSAK 414"}
                 </h2>
                 <span className="bg-gradient-to-r from-orange-100 to-amber-100 text-orange-700 text-[10px] sm:text-xs px-3 py-1 rounded-full font-bold border border-orange-200">
                   {totalDetails} Rows
@@ -882,7 +882,7 @@ export default function ProcessPage() {
                   <tr>
                     <th className="px-4 py-3 whitespace-nowrap">Status</th>
                     <th className="px-4 py-3 whitespace-nowrap bg-gradient-to-r from-blue-100 to-indigo-100 text-blue-800 border-x border-blue-200 sticky left-0 z-20">
-                      💰 PSAK 413
+                      💰 PSAK 414
                     </th>
                     <th className="px-4 py-3 whitespace-nowrap">Kode Cab</th>
                     <th className="px-4 py-3 whitespace-nowrap">No Rekening</th>
@@ -1155,7 +1155,7 @@ export default function ProcessPage() {
                 {currentImport && (
                   <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-4 mb-6 border-2 border-blue-100">
                     <p className="text-xs text-blue-500 font-bold uppercase tracking-wider mb-1">
-                      Total PSAK 413
+                      Total PSAK 414
                     </p>
                     <p className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
                       {formatCurrency(currentImport.total_psak413_amount || 0)}

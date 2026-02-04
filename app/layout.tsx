@@ -16,9 +16,9 @@ const RussoOneMono = Russo_One({
 });
 
 export const metadata: Metadata = {
-  title: "PSAK-413",
+  title: "PSAK-414",
   description:
-    "Proses ECL, penyesuaian saldo/pinjaman, dan posting GL sesuai PSAK-413 dengan rekonsiliasi real-time.",
+    "Proses ECL, penyesuaian saldo/pinjaman, dan posting GL sesuai PSAK-414 dengan rekonsiliasi real-time.",
 };
 
 export default function RootLayout({

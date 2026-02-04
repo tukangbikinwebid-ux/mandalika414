@@ -56,7 +56,7 @@ function LoginPage() {
       <div className="flex z-20 bg-white rounded-t-4xl w-full md:w-1/2 flex-col items-center justify-center px-6 py-10 md:rounded-tl-[60px] md:rounded-bl-[60px]">
         <div className="mb-8 text-center">
           <p className="text-xs font-semibold tracking-widest text-yellow-600">
-            PSAK-413
+            PSAK-414
           </p>
           <h1 className="mt-1 text-2xl font-extrabold text-slate-900">
             Sign In

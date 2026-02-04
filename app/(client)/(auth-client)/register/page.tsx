@@ -95,7 +95,7 @@ function RegisterContent() {
     <AuthShell
       images={IMAGES}
       title="Daftar"
-      brand="PSAK-413"
+      brand="PSAK-414"
       slideIntervalMs={3000}
     >
       <p className="mb-6 text-white/80">

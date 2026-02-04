@@ -35,11 +35,11 @@ type FooterModel = {
 
 const DEFAULT_DATA: FooterModel = {
   about: {
-    name: "PSAK-413",
+    name: "PSAK-414",
     description:
-      "PSAK-413 adalah tempat top up games murah, cepat, dan terpercaya. Proses 1–3 detik, buka 24 jam, metode pembayaran lengkap. Jika ada kendala klik tombol Chat CS di kanan bawah.",
+      "PSAK-414 adalah tempat top up games murah, cepat, dan terpercaya. Proses 1–3 detik, buka 24 jam, metode pembayaran lengkap. Jika ada kendala klik tombol Chat CS di kanan bawah.",
     logoSrc: "/images/kios-tetta.png",
-    copyright: "© 2025 PSAK-413. All rights reserved.",
+    copyright: "© 2025 PSAK-414. All rights reserved.",
   },
   socials: [
     { name: "Instagram", url: "#", icon: "ig" },
@@ -111,7 +111,7 @@ export default function Footer() {
               <div className="flex items-center gap-3">
                 <Image
                   src={data.about.logoSrc}
-                  alt="PSAK-413 logo"
+                  alt="PSAK-414 logo"
                   width={64}
                   height={64}
                   className="h-16 w-16 object-contain"
@@ -160,7 +160,7 @@ export default function Footer() {
 
           <div className="flex flex-col items-start justify-between gap-4 py-6 text-sm text-white/60 sm:flex-row">
             <span>{data.about.copyright}</span>
-            <span>Didesain untuk gamer — nuansa merah PSAK-413</span>
+            <span>Didesain untuk gamer — nuansa merah PSAK-414</span>
           </div>
         </div>
       </div>

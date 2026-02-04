@@ -323,7 +323,7 @@ export default function PostGLPage() {
               </div>
               <div>
                 <p className="text-xs text-gray-500 font-medium uppercase tracking-wider">
-                  Total PSAK 413
+                  Total PSAK 414
                 </p>
                 <p className="text-xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-600">
                   {rupiah(totalAmount)}
@@ -424,7 +424,7 @@ export default function PostGLPage() {
                     Jumlah Rekening
                   </th>
                   <th className="px-6 py-4 text-xs font-black text-orange-700 uppercase tracking-wider text-right">
-                    Total PSAK 413
+                    Total PSAK 414
                   </th>
                   <th className="px-6 py-4 text-xs font-black text-orange-700 uppercase tracking-wider">
                     Tanggal Proses
@@ -460,7 +460,7 @@ export default function PostGLPage() {
                         Belum ada data movement
                       </p>
                       <p className="text-sm">
-                        Upload file PSAK 413 terlebih dahulu
+                        Upload file PSAK 414 terlebih dahulu
                       </p>
                     </td>
                   </tr>
@@ -652,7 +652,7 @@ export default function PostGLPage() {
                     </div>
                     <div>
                       <p className="text-xs text-blue-200 uppercase font-medium">
-                        Total PSAK 413
+                        Total PSAK 414
                       </p>
                       <p className="text-3xl font-black">
                         {rupiah(selectedGroup.total_psak413_amount)}
@@ -677,7 +677,7 @@ export default function PostGLPage() {
                           Status
                         </th>
                         <th className="px-4 py-3 text-xs font-black text-blue-600 uppercase bg-blue-50">
-                          PSAK 413
+                          PSAK 414
                         </th>
                         <th className="px-4 py-3 text-xs font-black text-gray-600 uppercase">
                           No. Rekening
